@@ -1,0 +1,7 @@
+langchain
+langchain-community
+sqlalchemy
+psycopg2-binary
+requests
+python-dotenv
+streamlit
